@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-23T15:08:17.107Z",
+  "generatedAt": "2026-12-01T16:04:10.132Z",
   "summary": {
-    "totalRequirements": 82,
+    "totalRequirements": 88,
     "withAutomatedCoverage": 5,
-    "withoutAutomatedCoverage": 77,
+    "withoutAutomatedCoverage": 83,
     "totalAutomatedScenarios": 51,
     "notMappedScenarioCount": 4,
     "featureFilesScanned": 8
@@ -63,6 +63,14 @@
       ]
     },
     {
+      "id": "biotronik-connection-management",
+      "scenarioCount": 0,
+      "files": [],
+      "hasAutomatedCoverage": false,
+      "hasPrd": false,
+      "prdTitles": []
+    },
+    {
       "id": "bulk-archive-count-lock-mapper",
       "scenarioCount": 0,
       "files": [],
@@ -80,6 +88,14 @@
     },
     {
       "id": "bulk-report-response-shared",
+      "scenarioCount": 0,
+      "files": [],
+      "hasAutomatedCoverage": false,
+      "hasPrd": false,
+      "prdTitles": []
+    },
+    {
+      "id": "clinic-organization-management",
       "scenarioCount": 0,
       "files": [],
       "hasAutomatedCoverage": false,
@@ -263,6 +279,16 @@
       ]
     },
     {
+      "id": "hf-patient-tab",
+      "scenarioCount": 0,
+      "files": [],
+      "hasAutomatedCoverage": false,
+      "hasPrd": true,
+      "prdTitles": [
+        "PRD 01 · HF Tab v0: Patient Chart (Charts and Table views)"
+      ]
+    },
+    {
       "id": "home",
       "scenarioCount": 0,
       "files": [],
@@ -342,6 +368,14 @@
       ]
     },
     {
+      "id": "mdt-timestamp-sync-admin",
+      "scenarioCount": 0,
+      "files": [],
+      "hasAutomatedCoverage": false,
+      "hasPrd": false,
+      "prdTitles": []
+    },
+    {
       "id": "minerva-dev-fixtures",
       "scenarioCount": 0,
       "files": [],
@@ -376,6 +410,14 @@
       "prdTitles": [
         "PRD: Notes Tab (Patient Chart)"
       ]
+    },
+    {
+      "id": "orm-intake-admin",
+      "scenarioCount": 0,
+      "files": [],
+      "hasAutomatedCoverage": false,
+      "hasPrd": false,
+      "prdTitles": []
     },
     {
       "id": "overlay-dismissal-shared",
@@ -438,6 +480,14 @@
         "PRD: New Patient Workflow Overview",
         "PRD: Patient Profile Tab (Patient Chart)"
       ]
+    },
+    {
+      "id": "patient-merge-duplicate-search",
+      "scenarioCount": 0,
+      "files": [],
+      "hasAutomatedCoverage": false,
+      "hasPrd": false,
+      "prdTitles": []
     },
     {
       "id": "report-bulk-export-base",

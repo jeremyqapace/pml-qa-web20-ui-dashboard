@@ -1,34 +1,34 @@
 {
-  "runId": "R-473",
-  "generatedAt": "2026-11-23T15:08:16.465Z",
-  "branch": "16/merge",
+  "runId": "R-474",
+  "generatedAt": "2026-12-01T16:04:09.570Z",
+  "branch": "main",
   "suite": "Smoke",
   "env": "QA",
   "baseUrl": "https://qa.pacematelive.com/web20/home",
   "tags": "@Smoke",
-  "runUrl": "https://github.com/PaceMateLive/web20_webAutomation_PaceMateLive/actions/runs/45194172664",
+  "runUrl": "https://github.com/PaceMateLive/web20_webAutomation_PaceMateLive/actions/runs/46679575856",
   "summary": {
     "total": 62,
-    "passed": 57,
-    "failed": 5,
+    "passed": 54,
+    "failed": 8,
     "flaky": 0,
-    "rate": 91.9,
-    "duration": "31m 31s",
-    "prevRunId": "R-472",
-    "prevRate": 93.3,
-    "prevTotal": 60,
-    "prevFailed": 4,
+    "rate": 87.1,
+    "duration": "24m 40s",
+    "prevRunId": "R-473",
+    "prevRate": 91.9,
+    "prevTotal": 62,
+    "prevFailed": 5,
     "prevFlaky": 0,
-    "prevDuration": "27m 55s",
+    "prevDuration": "31m 31s",
     "consecutivePassing": 0
   },
   "layers": {
     "ui": {
       "total": 62,
-      "passed": 57,
-      "failed": 5,
+      "passed": 54,
+      "failed": 8,
       "flaky": 0,
-      "rate": 91.9
+      "rate": 87.1
     },
     "api": {
       "total": 0,
@@ -41,13 +41,12 @@
   "comp": [
     {
       "name": "Dashboard Module Smoke",
-      "pct": 93,
-      "passed": 26,
+      "pct": 82,
+      "passed": 23,
       "total": 28,
-      "failed": 2,
+      "failed": 5,
       "flaky": 0,
       "sparks": [
-        100,
         100,
         100,
         83,
@@ -56,7 +55,8 @@
         100,
         100,
         96,
-        93
+        93,
+        82
       ]
     },
     {
@@ -94,8 +94,8 @@
         90,
         90,
         90,
-        90,
         88,
+        90,
         90
       ]
     },
@@ -112,9 +112,9 @@
         100,
         100,
         100,
-        100,
         50,
         100,
+        83,
         83,
         83
       ]
@@ -201,19 +201,19 @@
     }
   ],
   "hRuns": [
-    "R-469",
     "R-470",
     "R-471",
     "R-472",
-    "R-473"
+    "R-473",
+    "R-474"
   ],
   "hData": [
     [
       100,
       100,
-      100,
       96,
-      93
+      93,
+      82
     ],
     [
       100,
@@ -225,14 +225,14 @@
     [
       100,
       100,
-      100,
       88,
+      90,
       90
     ],
     [
-      100,
       50,
       100,
+      83,
       83,
       83
     ],
@@ -267,7 +267,6 @@
   ],
   "trend": {
     "labels": [
-      "R-464",
       "R-465",
       "R-466",
       "R-467",
@@ -276,10 +275,10 @@
       "R-470",
       "R-471",
       "R-472",
-      "R-473"
+      "R-473",
+      "R-474"
     ],
     "passed": [
-      46,
       46,
       46,
       42,
@@ -288,10 +287,10 @@
       43,
       46,
       56,
-      57
+      57,
+      54
     ],
     "failed": [
-      1,
       1,
       1,
       5,
@@ -300,7 +299,8 @@
       4,
       1,
       4,
-      5
+      5,
+      8
     ],
     "flaky": [
       0,
@@ -322,7 +322,7 @@
       "comp": "Dashboard Module Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "22s",
+      "dur": "12s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -391,7 +391,7 @@
       "comp": "Dashboard Module Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "39s",
+      "dur": "14s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -435,7 +435,7 @@
       "comp": "Dashboard Module Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "18s",
+      "dur": "10s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -524,7 +524,7 @@
       "comp": "Dashboard Module Smoke",
       "type": "UI",
       "status": "failed",
-      "dur": "16s",
+      "dur": "12s",
       "err": "Error: expect(received).toEqual(expected) // deep equality",
       "endpoint": null,
       "failedStep": "the minimized sidebar should show icons for:",
@@ -591,7 +591,7 @@
       "comp": "Dashboard Module Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "26s",
+      "dur": "10s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -676,7 +676,7 @@
       "comp": "Dashboard Module Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "26s",
+      "dur": "9s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -761,7 +761,7 @@
       "comp": "Dashboard Module Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "28s",
+      "dur": "9s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -857,7 +857,7 @@
       "comp": "Dashboard Module Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "38s",
+      "dur": "9s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -941,12 +941,12 @@
       "name": "[Dashboard] - TC-0045 - Pacemate CRM Reports - Dashboard - Filter by Group in Dashboard",
       "comp": "Dashboard Module Smoke",
       "type": "UI",
-      "status": "passed",
-      "dur": "44s",
-      "err": null,
+      "status": "failed",
+      "dur": "21s",
+      "err": "Error: expect(locator).toHaveText(expected) failed",
       "endpoint": null,
-      "failedStep": null,
-      "fullErr": null,
+      "failedStep": "the dashboard should only show reports from the selected group",
+      "fullErr": "Error: expect(locator).toHaveText(expected) failed\nLocator:  getByTestId('ptf-filter-btn').locator('.active-filter-count')\nExpected: \"1\"\nReceived: \"2\"\nTimeout:  10000ms\nCall log:",
       "payload": null,
       "requestPayload": null,
       "steps": [
@@ -1013,11 +1013,11 @@
         },
         {
           "text": "Then the dashboard should only show reports from the selected group",
-          "status": "passed"
+          "status": "failed"
         },
         {
           "text": "When I reset the dashboard filters",
-          "status": "passed"
+          "status": "skipped"
         }
       ],
       "clickup": "https://app.clickup.com/t/868jqkzej"
@@ -1027,11 +1027,11 @@
       "comp": "Dashboard Module Smoke",
       "type": "UI",
       "status": "failed",
-      "dur": "28s",
+      "dur": "18s",
       "err": "locator.waitFor: Timeout 10000ms exceeded.",
       "endpoint": null,
       "failedStep": "the duplicated list should appear as a tab on the dashboard",
-      "fullErr": "locator.waitFor: Timeout 10000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByTestId('data-table-tabs').getByRole('tab', { name: 'Unresolved Remotes (Copy 17)', exact: true }) to be visible\u001b[22m",
+      "fullErr": "locator.waitFor: Timeout 10000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByTestId('data-table-tabs').getByRole('tab', { name: 'Unresolved Remotes (Copy 74)', exact: true }) to be visible\u001b[22m",
       "payload": null,
       "requestPayload": null,
       "steps": [
@@ -1087,7 +1087,7 @@
       "comp": "Dashboard Module Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "32s",
+      "dur": "14s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -1191,12 +1191,12 @@
       "name": "[Dashboard] - TC-0051 - Pacemate CRM Reports - Dashboard - Sort Group By Report Count Descending",
       "comp": "Dashboard Module Smoke",
       "type": "UI",
-      "status": "passed",
-      "dur": "19s",
-      "err": null,
+      "status": "failed",
+      "dur": "14s",
+      "err": "locator.waitFor: Timeout 5000ms exceeded.",
       "endpoint": null,
-      "failedStep": null,
-      "fullErr": null,
+      "failedStep": "the Sort Group By menu should show the following options:",
+      "fullErr": "locator.waitFor: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('listbox').getByRole('option', { name: 'Report Count Ascending', exact: true }) to be visible\u001b[22m",
       "payload": null,
       "requestPayload": null,
       "steps": [
@@ -1226,7 +1226,7 @@
         },
         {
           "text": "Then the Sort Group By menu should show the following options:",
-          "status": "passed",
+          "status": "failed",
           "rows": [
             [
               "Severity Ascending"
@@ -1244,23 +1244,23 @@
         },
         {
           "text": "When I select \"Report Count Descending\" from the Sort Group By menu",
-          "status": "passed"
+          "status": "skipped"
         },
         {
           "text": "Then \"Report Count Descending\" should be selected in the Sort Group By menu",
-          "status": "passed"
+          "status": "skipped"
         },
         {
           "text": "And the patient groups should be ordered from most reports to fewest reports",
-          "status": "passed"
+          "status": "skipped"
         },
         {
           "text": "When I restore the Sort Group By selection",
-          "status": "passed"
+          "status": "skipped"
         },
         {
           "text": "And I restore the Group by Patient setting",
-          "status": "passed"
+          "status": "skipped"
         }
       ],
       "clickup": "https://app.clickup.com/t/868k03m3v"
@@ -1269,12 +1269,12 @@
       "name": "[Dashboard] - TC-0052 - Pacemate CRM Reports - Dashboard - Sort Group By Report Count Ascending",
       "comp": "Dashboard Module Smoke",
       "type": "UI",
-      "status": "passed",
-      "dur": "21s",
-      "err": null,
+      "status": "failed",
+      "dur": "14s",
+      "err": "locator.waitFor: Timeout 5000ms exceeded.",
       "endpoint": null,
-      "failedStep": null,
-      "fullErr": null,
+      "failedStep": "the Sort Group By menu should show the following options:",
+      "fullErr": "locator.waitFor: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('listbox').getByRole('option', { name: 'Report Count Ascending', exact: true }) to be visible\u001b[22m",
       "payload": null,
       "requestPayload": null,
       "steps": [
@@ -1304,7 +1304,7 @@
         },
         {
           "text": "Then the Sort Group By menu should show the following options:",
-          "status": "passed",
+          "status": "failed",
           "rows": [
             [
               "Severity Ascending"
@@ -1322,23 +1322,23 @@
         },
         {
           "text": "When I select \"Report Count Ascending\" from the Sort Group By menu",
-          "status": "passed"
+          "status": "skipped"
         },
         {
           "text": "Then \"Report Count Ascending\" should be selected in the Sort Group By menu",
-          "status": "passed"
+          "status": "skipped"
         },
         {
           "text": "And the patient groups should be ordered from fewest reports to most reports",
-          "status": "passed"
+          "status": "skipped"
         },
         {
           "text": "When I restore the Sort Group By selection",
-          "status": "passed"
+          "status": "skipped"
         },
         {
           "text": "And I restore the Group by Patient setting",
-          "status": "passed"
+          "status": "skipped"
         }
       ],
       "clickup": "https://app.clickup.com/t/868k1a5qg"
@@ -1348,7 +1348,7 @@
       "comp": "Dashboard Module Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "19s",
+      "dur": "21s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -1416,7 +1416,7 @@
       "comp": "Dashboard Module Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "21s",
+      "dur": "18s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -1488,7 +1488,7 @@
       "comp": "Dashboard Module Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "19s",
+      "dur": "11s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -1554,7 +1554,7 @@
       "comp": "Dashboard Module Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "16s",
+      "dur": "8s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -1620,7 +1620,7 @@
       "comp": "Dashboard Module Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "4s",
+      "dur": "3s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -1660,7 +1660,7 @@
       "comp": "Dashboard Module Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "16s",
+      "dur": "17s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -1788,7 +1788,7 @@
       "comp": "Dashboard Module Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "36s",
+      "dur": "33s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -1899,7 +1899,7 @@
       "comp": "Dashboard Module Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "1m 6s",
+      "dur": "1m 5s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -1979,7 +1979,7 @@
       "comp": "Dashboard Module Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "2m 6s",
+      "dur": "1m 53s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -2102,7 +2102,7 @@
       "comp": "Dashboard Module Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "2m 24s",
+      "dur": "2m 17s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -2225,7 +2225,7 @@
       "comp": "Dashboard Module Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "1m 7s",
+      "dur": "1m 1s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -2336,7 +2336,7 @@
       "comp": "Dashboard Module Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "1m 11s",
+      "dur": "1m 9s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -2451,7 +2451,7 @@
       "comp": "Dashboard Module Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "1m 51s",
+      "dur": "1m 54s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -2580,7 +2580,7 @@
       "comp": "Dashboard Module Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "1m 33s",
+      "dur": "1m 30s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -2709,7 +2709,7 @@
       "comp": "InClinic Worklist Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "11s",
+      "dur": "9s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -2852,7 +2852,7 @@
       "comp": "Patient Details Module Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "24s",
+      "dur": "23s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -2916,7 +2916,7 @@
       "comp": "Patient Details Module Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "29s",
+      "dur": "27s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -3016,7 +3016,7 @@
       "comp": "Patient Details Module Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "31s",
+      "dur": "27s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -3120,7 +3120,7 @@
       "comp": "Patient Details Module Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "28s",
+      "dur": "29s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -3220,7 +3220,7 @@
       "comp": "Patient Details Module Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "28s",
+      "dur": "27s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -3420,7 +3420,7 @@
       "comp": "Patient Details Module Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "28s",
+      "dur": "27s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -3520,7 +3520,7 @@
       "comp": "Patient Details Module Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "27s",
+      "dur": "25s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -3603,7 +3603,7 @@
       "comp": "Patient Details Module Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "25s",
+      "dur": "26s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -3675,7 +3675,7 @@
       "comp": "Report Viewer Module Smoke",
       "type": "UI",
       "status": "failed",
-      "dur": "1m 38s",
+      "dur": "1m 12s",
       "err": "Error: function timed out, ensure the promise resolves within 60000 milliseconds",
       "endpoint": null,
       "failedStep": "I select \"High Priority\" as the alert type",
@@ -3747,7 +3747,7 @@
       "comp": "Report Viewer Module Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "38s",
+      "dur": "13s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -3811,7 +3811,7 @@
       "comp": "Report Viewer Module Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "38s",
+      "dur": "13s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -3871,7 +3871,7 @@
       "comp": "Report Viewer Module Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "37s",
+      "dur": "12s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -3919,7 +3919,7 @@
       "comp": "Report Viewer Module Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "38s",
+      "dur": "14s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -3979,7 +3979,7 @@
       "comp": "Report Viewer Module Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "37s",
+      "dur": "14s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -4164,7 +4164,7 @@
       "comp": "Customize List Panel",
       "type": "UI",
       "status": "passed",
-      "dur": "6s",
+      "dur": "4s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -4200,7 +4200,7 @@
       "comp": "Login",
       "type": "UI",
       "status": "passed",
-      "dur": "6s",
+      "dur": "4s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -4224,7 +4224,7 @@
       "comp": "Login",
       "type": "UI",
       "status": "passed",
-      "dur": "6s",
+      "dur": "5s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -4248,7 +4248,7 @@
       "comp": "Login",
       "type": "UI",
       "status": "passed",
-      "dur": "6s",
+      "dur": "5s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -4272,7 +4272,7 @@
       "comp": "Login",
       "type": "UI",
       "status": "passed",
-      "dur": "6s",
+      "dur": "5s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -4296,7 +4296,7 @@
       "comp": "Patients Module Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "5s",
+      "dur": "4s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -4328,7 +4328,7 @@
       "comp": "Patients Module Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "4s",
+      "dur": "3s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -4360,7 +4360,7 @@
       "comp": "Patients Module Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "4s",
+      "dur": "3s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -4392,7 +4392,7 @@
       "comp": "Patients Module Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "4s",
+      "dur": "3s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -4488,7 +4488,7 @@
       "comp": "Web 2.0 Sidebar Navigation Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "4s",
+      "dur": "3s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -4520,7 +4520,7 @@
       "comp": "Web 2.0 Sidebar Navigation Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "3s",
+      "dur": "2s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -4552,7 +4552,7 @@
       "comp": "Web 2.0 Sidebar Navigation Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "5s",
+      "dur": "4s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -4600,7 +4600,7 @@
       "comp": "Web 2.0 Sidebar Navigation Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "6s",
+      "dur": "5s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -4648,7 +4648,7 @@
       "comp": "Web 2.0 Sidebar Navigation Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "5s",
+      "dur": "3s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -4688,7 +4688,7 @@
       "comp": "Web 2.0 Sidebar Navigation Smoke",
       "type": "UI",
       "status": "failed",
-      "dur": "12s",
+      "dur": "11s",
       "err": "Error: Sidebar has no \"System Alerts\" section for this user",
       "endpoint": null,
       "failedStep": "I expand the \"System Alerts\" section in the sidebar",
