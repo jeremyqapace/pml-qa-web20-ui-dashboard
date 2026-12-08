@@ -1,88 +1,5 @@
 [
   {
-    "runNum": 470,
-    "runId": "R-470",
-    "rate": 91.5,
-    "total": 47,
-    "passed": 43,
-    "failed": 4,
-    "flaky": 0,
-    "duration": "20m 8s",
-    "generatedAt": "2026-11-09T18:47:28.664Z",
-    "suite": "Smoke",
-    "env": "QA",
-    "baseUrl": "https://qa.pacematelive.com/web20/home",
-    "tags": "@Smoke",
-    "branch": "main",
-    "compRates": {
-      "Dashboard Module Smoke": {
-        "rate": 100,
-        "passed": 23,
-        "failed": 0,
-        "flaky": 0,
-        "total": 23
-      },
-      "InClinic Worklist Smoke": {
-        "rate": 100,
-        "passed": 1,
-        "failed": 0,
-        "flaky": 0,
-        "total": 1
-      },
-      "Report Viewer Module Smoke": {
-        "rate": 50,
-        "passed": 3,
-        "failed": 3,
-        "flaky": 0,
-        "total": 6
-      },
-      "Customize List Panel": {
-        "rate": 100,
-        "passed": 2,
-        "failed": 0,
-        "flaky": 0,
-        "total": 2
-      },
-      "Login": {
-        "rate": 100,
-        "passed": 4,
-        "failed": 0,
-        "flaky": 0,
-        "total": 4
-      },
-      "Patients Module Smoke": {
-        "rate": 100,
-        "passed": 4,
-        "failed": 0,
-        "flaky": 0,
-        "total": 4
-      },
-      "Web 2.0 Sidebar Navigation Smoke": {
-        "rate": 86,
-        "passed": 6,
-        "failed": 1,
-        "flaky": 0,
-        "total": 7
-      }
-    },
-    "layers": {
-      "ui": {
-        "total": 47,
-        "passed": 43,
-        "failed": 4,
-        "flaky": 0,
-        "rate": 91.5
-      },
-      "api": {
-        "total": 0,
-        "passed": 0,
-        "failed": 0,
-        "flaky": 0,
-        "rate": 0
-      }
-    }
-  },
-  {
     "runNum": 471,
     "runId": "R-471",
     "rate": 97.9,
@@ -875,6 +792,96 @@
         "failed": 8,
         "flaky": 0,
         "rate": 87.1
+      },
+      "api": {
+        "total": 0,
+        "passed": 0,
+        "failed": 0,
+        "flaky": 0,
+        "rate": 0
+      }
+    }
+  },
+  {
+    "runNum": 480,
+    "runId": "R-480",
+    "rate": 71.4,
+    "total": 70,
+    "passed": 50,
+    "failed": 20,
+    "flaky": 0,
+    "duration": "18m 44s",
+    "generatedAt": "2026-12-08T19:47:47.906Z",
+    "suite": "Smoke",
+    "env": "QA",
+    "baseUrl": "https://qa.pacematelive.com/web20/home",
+    "tags": "@Smoke",
+    "branch": "17/merge",
+    "compRates": {
+      "Dashboard Module Smoke": {
+        "rate": 57,
+        "passed": 16,
+        "failed": 12,
+        "flaky": 0,
+        "total": 28
+      },
+      "InClinic Worklist Smoke": {
+        "rate": 100,
+        "passed": 1,
+        "failed": 0,
+        "flaky": 0,
+        "total": 1
+      },
+      "Patient Details Module Smoke": {
+        "rate": 94,
+        "passed": 17,
+        "failed": 1,
+        "flaky": 0,
+        "total": 18
+      },
+      "Report Viewer Module Smoke": {
+        "rate": 83,
+        "passed": 5,
+        "failed": 1,
+        "flaky": 0,
+        "total": 6
+      },
+      "Customize List Panel": {
+        "rate": 100,
+        "passed": 2,
+        "failed": 0,
+        "flaky": 0,
+        "total": 2
+      },
+      "Login": {
+        "rate": 100,
+        "passed": 4,
+        "failed": 0,
+        "flaky": 0,
+        "total": 4
+      },
+      "Patients Module Smoke": {
+        "rate": 100,
+        "passed": 4,
+        "failed": 0,
+        "flaky": 0,
+        "total": 4
+      },
+      "Web 2.0 Sidebar Navigation Smoke": {
+        "rate": 14,
+        "passed": 1,
+        "failed": 6,
+        "flaky": 0,
+        "total": 7
+      }
+    },
+    "layers": {
+      "ui": {
+        "total": 70,
+        "passed": 50,
+        "failed": 20,
+        "flaky": 0,
+        "rate": 71.4
       },
       "api": {
         "total": 0,

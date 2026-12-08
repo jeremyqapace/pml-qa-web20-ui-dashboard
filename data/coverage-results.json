@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T23:37:39.319Z",
+  "generatedAt": "2026-12-08T19:47:48.488Z",
   "summary": {
-    "totalRequirements": 88,
+    "totalRequirements": 93,
     "withAutomatedCoverage": 5,
-    "withoutAutomatedCoverage": 83,
+    "withoutAutomatedCoverage": 88,
     "totalAutomatedScenarios": 51,
     "notMappedScenarioCount": 4,
     "featureFilesScanned": 8
@@ -242,6 +242,14 @@
       ]
     },
     {
+      "id": "filter-bar-shared",
+      "scenarioCount": 0,
+      "files": [],
+      "hasAutomatedCoverage": false,
+      "hasPrd": false,
+      "prdTitles": []
+    },
+    {
       "id": "filter-persistence-shared",
       "scenarioCount": 0,
       "files": [],
@@ -323,6 +331,14 @@
     },
     {
       "id": "list-config-service-shared",
+      "scenarioCount": 0,
+      "files": [],
+      "hasAutomatedCoverage": false,
+      "hasPrd": false,
+      "prdTitles": []
+    },
+    {
+      "id": "list-density-shared",
       "scenarioCount": 0,
       "files": [],
       "hasAutomatedCoverage": false,
@@ -490,6 +506,16 @@
       "prdTitles": []
     },
     {
+      "id": "proxima-academy",
+      "scenarioCount": 0,
+      "files": [],
+      "hasAutomatedCoverage": false,
+      "hasPrd": true,
+      "prdTitles": [
+        "PRD 01: Foundation and API (Proxima Academy)"
+      ]
+    },
+    {
       "id": "report-bulk-export-base",
       "scenarioCount": 0,
       "files": [],
@@ -550,6 +576,16 @@
       "hasPrd": true,
       "prdTitles": [
         "PRD: PaceMate Echo (Report-Level AI Assistant)"
+      ]
+    },
+    {
+      "id": "report-viewer-in-clinic-billing",
+      "scenarioCount": 0,
+      "files": [],
+      "hasAutomatedCoverage": false,
+      "hasPrd": true,
+      "prdTitles": [
+        "PRD: Report Page In-Clinic Billing Selection (ICB-CD-v1.0)"
       ]
     },
     {
@@ -719,6 +755,16 @@
       "hasAutomatedCoverage": false,
       "hasPrd": false,
       "prdTitles": []
+    },
+    {
+      "id": "threaded-notes",
+      "scenarioCount": 0,
+      "files": [],
+      "hasAutomatedCoverage": false,
+      "hasPrd": true,
+      "prdTitles": [
+        "PRD 01: Threaded Notes & Mentions in Proxima"
+      ]
     },
     {
       "id": "training-video",
