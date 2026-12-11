@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T19:47:48.488Z",
+  "generatedAt": "2026-12-11T15:00:21.885Z",
   "summary": {
-    "totalRequirements": 93,
+    "totalRequirements": 94,
     "withAutomatedCoverage": 5,
-    "withoutAutomatedCoverage": 88,
+    "withoutAutomatedCoverage": 89,
     "totalAutomatedScenarios": 51,
     "notMappedScenarioCount": 4,
     "featureFilesScanned": 8
@@ -101,6 +101,16 @@
       "hasAutomatedCoverage": false,
       "hasPrd": false,
       "prdTitles": []
+    },
+    {
+      "id": "clinic-switches",
+      "scenarioCount": 0,
+      "files": [],
+      "hasAutomatedCoverage": false,
+      "hasPrd": true,
+      "prdTitles": [
+        "Addendum: Report Page Routing Settings"
+      ]
     },
     {
       "id": "common-patient",
