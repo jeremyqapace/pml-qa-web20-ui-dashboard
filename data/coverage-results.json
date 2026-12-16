@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T23:49:01.362Z",
+  "generatedAt": "2026-12-16T23:46:32.425Z",
   "summary": {
-    "totalRequirements": 94,
+    "totalRequirements": 98,
     "withAutomatedCoverage": 5,
-    "withoutAutomatedCoverage": 89,
+    "withoutAutomatedCoverage": 93,
     "totalAutomatedScenarios": 51,
     "notMappedScenarioCount": 4,
     "featureFilesScanned": 8
@@ -93,6 +93,16 @@
       "hasAutomatedCoverage": false,
       "hasPrd": false,
       "prdTitles": []
+    },
+    {
+      "id": "cardiomems-lookback",
+      "scenarioCount": 0,
+      "files": [],
+      "hasAutomatedCoverage": false,
+      "hasPrd": true,
+      "prdTitles": [
+        "PRD: CardioMEMS Alert Lookback (X of Y)"
+      ]
     },
     {
       "id": "clinic-organization-management",
@@ -504,7 +514,8 @@
       "hasPrd": true,
       "prdTitles": [
         "PRD: New Patient Workflow Overview",
-        "PRD: Patient Profile Tab (Patient Chart)"
+        "PRD: Patient Profile Tab (Patient Chart)",
+        "PRD 01: Summary Tab Redesign"
       ]
     },
     {
@@ -677,6 +688,22 @@
       "prdTitles": []
     },
     {
+      "id": "shared-devices-sort-picker",
+      "scenarioCount": 0,
+      "files": [],
+      "hasAutomatedCoverage": false,
+      "hasPrd": false,
+      "prdTitles": []
+    },
+    {
+      "id": "shared-folder-tabs",
+      "scenarioCount": 0,
+      "files": [],
+      "hasAutomatedCoverage": false,
+      "hasPrd": false,
+      "prdTitles": []
+    },
+    {
       "id": "shared-inline-field-validation",
       "scenarioCount": 0,
       "files": [],
@@ -718,6 +745,14 @@
     },
     {
       "id": "shared-tab-bar",
+      "scenarioCount": 0,
+      "files": [],
+      "hasAutomatedCoverage": false,
+      "hasPrd": false,
+      "prdTitles": []
+    },
+    {
+      "id": "shared-text-editor",
       "scenarioCount": 0,
       "files": [],
       "hasAutomatedCoverage": false,

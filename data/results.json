@@ -1,34 +1,34 @@
 {
-  "runId": "R-484",
-  "generatedAt": "2026-12-14T23:49:00.810Z",
+  "runId": "R-485",
+  "generatedAt": "2026-12-16T23:46:31.851Z",
   "branch": "main",
   "suite": "Smoke",
   "env": "QA",
   "baseUrl": "https://qa.pacematelive.com/web20/home",
   "tags": "@Smoke",
-  "runUrl": "https://github.com/PaceMateLive/web20_webAutomation_PaceMateLive/actions/runs/49414946062",
+  "runUrl": "https://github.com/PaceMateLive/web20_webAutomation_PaceMateLive/actions/runs/49926968447",
   "summary": {
     "total": 70,
-    "passed": 50,
-    "failed": 20,
+    "passed": 51,
+    "failed": 19,
     "flaky": 0,
-    "rate": 71.4,
-    "duration": "19m 24s",
-    "prevRunId": "R-483",
-    "prevRate": 64.3,
+    "rate": 72.9,
+    "duration": "21m 55s",
+    "prevRunId": "R-484",
+    "prevRate": 71.4,
     "prevTotal": 70,
-    "prevFailed": 25,
+    "prevFailed": 20,
     "prevFlaky": 0,
-    "prevDuration": "18m 50s",
+    "prevDuration": "19m 24s",
     "consecutivePassing": 0
   },
   "layers": {
     "ui": {
       "total": 70,
-      "passed": 50,
-      "failed": 20,
+      "passed": 51,
+      "failed": 19,
       "flaky": 0,
-      "rate": 71.4
+      "rate": 72.9
     },
     "api": {
       "total": 0,
@@ -41,13 +41,12 @@
   "comp": [
     {
       "name": "Dashboard Module Smoke",
-      "pct": 46,
-      "passed": 13,
+      "pct": 50,
+      "passed": 14,
       "total": 28,
-      "failed": 15,
+      "failed": 14,
       "flaky": 0,
       "sparks": [
-        82,
         82,
         82,
         82,
@@ -56,7 +55,8 @@
         50,
         54,
         50,
-        46
+        46,
+        50
       ]
     },
     {
@@ -91,10 +91,10 @@
         90,
         90,
         90,
-        90,
         94,
         94,
         94,
+        100,
         100,
         100
       ]
@@ -112,10 +112,10 @@
         83,
         83,
         83,
-        83,
         33,
         33,
         17,
+        33,
         33
       ]
     },
@@ -191,29 +191,29 @@
         86,
         86,
         86,
-        86,
         14,
         86,
         86,
         14,
+        86,
         86
       ]
     }
   ],
   "hRuns": [
-    "R-480",
     "R-481",
     "R-482",
     "R-483",
-    "R-484"
+    "R-484",
+    "R-485"
   ],
   "hData": [
     [
-      57,
       50,
       54,
       50,
-      46
+      46,
+      50
     ],
     [
       100,
@@ -225,15 +225,15 @@
     [
       94,
       94,
-      94,
+      100,
       100,
       100
     ],
     [
-      83,
       33,
       33,
       17,
+      33,
       33
     ],
     [
@@ -258,16 +258,15 @@
       100
     ],
     [
-      14,
       86,
       86,
       14,
+      86,
       86
     ]
   ],
   "trend": {
     "labels": [
-      "R-475",
       "R-476",
       "R-477",
       "R-478",
@@ -276,10 +275,10 @@
       "R-481",
       "R-482",
       "R-483",
-      "R-484"
+      "R-484",
+      "R-485"
     ],
     "passed": [
-      54,
       54,
       54,
       54,
@@ -288,10 +287,10 @@
       50,
       51,
       45,
-      50
+      50,
+      51
     ],
     "failed": [
-      8,
       8,
       8,
       8,
@@ -300,7 +299,8 @@
       20,
       19,
       25,
-      20
+      20,
+      19
     ],
     "flaky": [
       0,
@@ -322,7 +322,7 @@
       "comp": "Dashboard Module Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "11s",
+      "dur": "12s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -390,12 +390,12 @@
       "name": "[Dashboard] - TC-0002 - Unresolved Remotes - Generate Template",
       "comp": "Dashboard Module Smoke",
       "type": "UI",
-      "status": "failed",
-      "dur": "1m 11s",
-      "err": "locator.click: Timeout 60000ms exceeded.",
+      "status": "passed",
+      "dur": "12s",
+      "err": null,
       "endpoint": null,
-      "failedStep": "I click the \"Generate Template\" button",
-      "fullErr": "locator.click: Timeout 60000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('button.split-btn-main').filter({ hasText: 'Generate Template' })\u001b[22m\n\u001b[2m    - locator resolved to <button type=\"button\" data-v-92fa4137=\"\" class=\"split-btn-main\">…</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m",
+      "failedStep": null,
+      "fullErr": null,
       "payload": null,
       "requestPayload": null,
       "steps": [
@@ -421,11 +421,11 @@
         },
         {
           "text": "And I click the \"Generate Template\" button",
-          "status": "failed"
+          "status": "passed"
         },
         {
           "text": "Then a Template generated successfully pop up should be visible",
-          "status": "skipped"
+          "status": "passed"
         }
       ],
       "clickup": "https://app.clickup.com/t/868j7ne3b"
@@ -435,7 +435,7 @@
       "comp": "Dashboard Module Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "7s",
+      "dur": "8s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -591,7 +591,7 @@
       "comp": "Dashboard Module Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "9s",
+      "dur": "10s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -676,7 +676,7 @@
       "comp": "Dashboard Module Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "13s",
+      "dur": "9s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -761,7 +761,7 @@
       "comp": "Dashboard Module Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "12s",
+      "dur": "10s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -942,7 +942,7 @@
       "comp": "Dashboard Module Smoke",
       "type": "UI",
       "status": "failed",
-      "dur": "31s",
+      "dur": "19s",
       "err": "Error: expect(locator).toHaveText(expected) failed",
       "endpoint": null,
       "failedStep": "the dashboard should only show reports from the selected group",
@@ -1027,11 +1027,11 @@
       "comp": "Dashboard Module Smoke",
       "type": "UI",
       "status": "failed",
-      "dur": "17s",
+      "dur": "20s",
       "err": "Error: expect(locator).toHaveCount(expected) failed",
       "endpoint": null,
       "failedStep": "I duplicate the \"Unresolved Remotes\" list in the List Manager",
-      "fullErr": "Error: expect(locator).toHaveCount(expected) failed\nLocator:  getByTestId('modal-content').filter({ has: locator('h3').filter({ hasText: 'List Manager' }) }).locator('.customizer-item .list-label')\nExpected: 162\nReceived: 161\nTimeout:  10000ms\nCall log:",
+      "fullErr": "Error: expect(locator).toHaveCount(expected) failed\nLocator:  getByTestId('modal-content').filter({ has: locator('h3').filter({ hasText: 'List Manager' }) }).locator('.customizer-item .list-label')\nExpected: 180\nReceived: 179\nTimeout:  10000ms\nCall log:",
       "payload": null,
       "requestPayload": null,
       "steps": [
@@ -1087,7 +1087,7 @@
       "comp": "Dashboard Module Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "13s",
+      "dur": "15s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -1192,7 +1192,7 @@
       "comp": "Dashboard Module Smoke",
       "type": "UI",
       "status": "failed",
-      "dur": "13s",
+      "dur": "15s",
       "err": "locator.waitFor: Timeout 5000ms exceeded.",
       "endpoint": null,
       "failedStep": "the Sort Group By menu should show the following options:",
@@ -1270,7 +1270,7 @@
       "comp": "Dashboard Module Smoke",
       "type": "UI",
       "status": "failed",
-      "dur": "13s",
+      "dur": "14s",
       "err": "locator.waitFor: Timeout 5000ms exceeded.",
       "endpoint": null,
       "failedStep": "the Sort Group By menu should show the following options:",
@@ -1620,7 +1620,7 @@
       "comp": "Dashboard Module Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "5s",
+      "dur": "4s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -1660,7 +1660,7 @@
       "comp": "Dashboard Module Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "16s",
+      "dur": "15s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -1899,7 +1899,7 @@
       "comp": "Dashboard Module Smoke",
       "type": "UI",
       "status": "failed",
-      "dur": "14s",
+      "dur": "13s",
       "err": "Error: Sidebar has no \"Notes\" section for this user",
       "endpoint": null,
       "failedStep": "I expand the \"Notes\" section in the sidebar",
@@ -2765,7 +2765,7 @@
       "comp": "Patient Details Module Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "17s",
+      "dur": "30s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -2852,7 +2852,7 @@
       "comp": "Patient Details Module Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "16s",
+      "dur": "30s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -2916,7 +2916,7 @@
       "comp": "Patient Details Module Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "21s",
+      "dur": "34s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -3016,7 +3016,7 @@
       "comp": "Patient Details Module Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "20s",
+      "dur": "36s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -3120,7 +3120,7 @@
       "comp": "Patient Details Module Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "26s",
+      "dur": "44s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -3246,7 +3246,7 @@
       "comp": "Patient Details Module Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "23s",
+      "dur": "37s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -3392,7 +3392,7 @@
       "comp": "Patient Details Module Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "23s",
+      "dur": "37s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -3515,7 +3515,7 @@
       "comp": "Patient Details Module Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "23s",
+      "dur": "39s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -3641,7 +3641,7 @@
       "comp": "Patient Details Module Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "21s",
+      "dur": "34s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -3741,7 +3741,7 @@
       "comp": "Patient Details Module Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "20s",
+      "dur": "35s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -3841,7 +3841,7 @@
       "comp": "Patient Details Module Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "21s",
+      "dur": "35s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -3941,7 +3941,7 @@
       "comp": "Patient Details Module Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "22s",
+      "dur": "35s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -4041,7 +4041,7 @@
       "comp": "Patient Details Module Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "22s",
+      "dur": "36s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -4149,7 +4149,7 @@
       "comp": "Patient Details Module Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "22s",
+      "dur": "35s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -4252,7 +4252,7 @@
       "comp": "Patient Details Module Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "23s",
+      "dur": "37s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -4359,7 +4359,7 @@
       "comp": "Patient Details Module Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "29s",
+      "dur": "42s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -4459,7 +4459,7 @@
       "comp": "Patient Details Module Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "21s",
+      "dur": "37s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -4542,7 +4542,7 @@
       "comp": "Patient Details Module Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "19s",
+      "dur": "34s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -4614,11 +4614,11 @@
       "comp": "Report Viewer Module Smoke",
       "type": "UI",
       "status": "failed",
-      "dur": "1m 12s",
-      "err": "Error: function timed out, ensure the promise resolves within 60000 milliseconds",
+      "dur": "36s",
+      "err": "Error: expect(locator).toBeEnabled() failed",
       "endpoint": null,
-      "failedStep": "I click the \"Alerts\" tab",
-      "fullErr": "Error: function timed out, ensure the promise resolves within 60000 milliseconds",
+      "failedStep": "the Unresolved Remotes dashboard is in its default state",
+      "fullErr": "Error: expect(locator).toBeEnabled() failed\nLocator:  locator('label.grouping-toggle').locator('input[type=\"checkbox\"]')\nExpected: enabled\nReceived: disabled\nTimeout:  30000ms\nCall log:",
       "payload": null,
       "requestPayload": null,
       "steps": [
@@ -4632,27 +4632,27 @@
         },
         {
           "text": "And the Unresolved Remotes dashboard is in its default state",
-          "status": "passed"
+          "status": "failed"
         },
         {
           "text": "When I hover over the first patient row",
-          "status": "passed"
+          "status": "skipped"
         },
         {
           "text": "And I click the clipboard icon to open the transmission",
-          "status": "passed"
+          "status": "skipped"
         },
         {
           "text": "And I close the report lock popup if present",
-          "status": "passed"
+          "status": "skipped"
         },
         {
           "text": "And I click the \"Details\" button above the report",
-          "status": "passed"
+          "status": "skipped"
         },
         {
           "text": "And I click the \"Alerts\" tab",
-          "status": "failed"
+          "status": "skipped"
         },
         {
           "text": "And I click the \"Add New Alert\" button",
@@ -4689,7 +4689,7 @@
       "dur": "1m 12s",
       "err": "Error: function timed out, ensure the promise resolves within 60000 milliseconds",
       "endpoint": null,
-      "failedStep": "I type \"Automated smoke test note\" into the observation text box",
+      "failedStep": "I click the \"Add New Note\" button",
       "fullErr": "Error: function timed out, ensure the promise resolves within 60000 milliseconds",
       "payload": null,
       "requestPayload": null,
@@ -4724,15 +4724,15 @@
         },
         {
           "text": "And I click the \"Add New Note\" button",
-          "status": "passed"
+          "status": "failed"
         },
         {
           "text": "And I select \"Call My Patient\" from the category dropdown",
-          "status": "passed"
+          "status": "skipped"
         },
         {
           "text": "And I type \"Automated smoke test note\" into the observation text box",
-          "status": "failed"
+          "status": "skipped"
         },
         {
           "text": "And I click the \"Post Note\" button",
@@ -4750,7 +4750,7 @@
       "comp": "Report Viewer Module Smoke",
       "type": "UI",
       "status": "failed",
-      "dur": "1m 11s",
+      "dur": "1m 12s",
       "err": "Error: function timed out, ensure the promise resolves within 60000 milliseconds",
       "endpoint": null,
       "failedStep": "I select the first PDF from the left panel",
@@ -4810,7 +4810,7 @@
       "comp": "Report Viewer Module Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "12s",
+      "dur": "11s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -4858,7 +4858,7 @@
       "comp": "Report Viewer Module Smoke",
       "type": "UI",
       "status": "failed",
-      "dur": "28s",
+      "dur": "27s",
       "err": "Error: Timeout 15000ms exceeded while waiting on the predicate",
       "endpoint": null,
       "failedStep": "I pin the first unpinned note",
@@ -4918,7 +4918,7 @@
       "comp": "Report Viewer Module Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "13s",
+      "dur": "15s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -5071,7 +5071,7 @@
       "comp": "Customize List Panel",
       "type": "UI",
       "status": "passed",
-      "dur": "5s",
+      "dur": "4s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -5103,7 +5103,7 @@
       "comp": "Customize List Panel",
       "type": "UI",
       "status": "passed",
-      "dur": "5s",
+      "dur": "6s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -5139,7 +5139,7 @@
       "comp": "Login",
       "type": "UI",
       "status": "passed",
-      "dur": "5s",
+      "dur": "6s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -5163,7 +5163,7 @@
       "comp": "Login",
       "type": "UI",
       "status": "passed",
-      "dur": "5s",
+      "dur": "6s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -5211,7 +5211,7 @@
       "comp": "Login",
       "type": "UI",
       "status": "passed",
-      "dur": "6s",
+      "dur": "5s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -5267,7 +5267,7 @@
       "comp": "Patients Module Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "5s",
+      "dur": "4s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -5331,7 +5331,7 @@
       "comp": "Patients Module Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "5s",
+      "dur": "4s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -5491,7 +5491,7 @@
       "comp": "Web 2.0 Sidebar Navigation Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "5s",
+      "dur": "4s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
@@ -5539,7 +5539,7 @@
       "comp": "Web 2.0 Sidebar Navigation Smoke",
       "type": "UI",
       "status": "passed",
-      "dur": "4s",
+      "dur": "5s",
       "err": null,
       "endpoint": null,
       "failedStep": null,
